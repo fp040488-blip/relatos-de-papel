@@ -1,6 +1,8 @@
 import { Link } from "react-router-dom";
 import BotonCarrito from "../components/botoncarrito";
-import { BookLogoIcon, SearchIcon } from "./Icons";
+import SearchBox from "./SearchBox";
+import PerfilButton from "./PerfilButton";
+import { BookLogoIcon } from "./Icons";
 import "../styles/navbarCarrito.css";
 
 function NavCarrito({
@@ -11,21 +13,6 @@ function NavCarrito({
   onAbrirCarrito,
   onIrPerfil,
 }) {
-  const handleChange = (e) => {
-    if (onBuscar) onBuscar(e.target.value);
-  };
-
-  const inicialPerfil = (
-    usuario?.nombre ??
-    usuario?.name ??
-    usuario?.email ??
-    "R"
-  )
-    .toString()
-    .trim()
-    .charAt(0)
-    .toUpperCase();
-
   return (
     <header className="topbar">
       <div className="topbar-inner">
@@ -36,31 +23,14 @@ function NavCarrito({
           <span className="brand-name">Relatos de Papel</span>
         </Link>
 
-        <div className="search-box">
-          <span className="search-icon" aria-hidden="true">
-            <SearchIcon width={16} height={16} />
-          </span>
-          <input
-            type="text"
-            className="search-input"
-            placeholder="Busca un libro por su título"
-            value={busqueda}
-            onChange={handleChange}
-          />
-        </div>
+        <SearchBox
+          busqueda={busqueda}
+          onBuscar={onBuscar}
+          placeholder="Busca un libro por su título"
+        />
 
         <div className="topbar-actions">
-          <button
-            type="button"
-            className="perfil-btn"
-            onClick={onIrPerfil}
-            title={usuario ? "Ir a mi perfil" : "Iniciar sesión"}
-          >
-            <span className="perfil-avatar">{inicialPerfil}</span>
-            <span className="perfil-texto">
-              {usuario ? "Mi perfil" : "Ingresar"}
-            </span>
-          </button>
+          <PerfilButton usuario={usuario} onIrPerfil={onIrPerfil} />
 
           <BotonCarrito
             totalItems={totalItems}
