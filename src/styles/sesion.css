@@ -49,3 +49,55 @@
   border-color: #b84a22 !important;
   color: #ffffff !important;
 }
+
+.label-campo {
+  display: block;
+  text-align: left !important;
+  font-weight: 600;
+  margin-bottom: 0.4rem;
+}
+
+.encabezado-password {
+  display: flex !important;
+  justify-content: space-between !important;
+  align-items: center !important;
+  width: 100%;
+  margin-bottom: 0.4rem;
+}
+
+.enlace-olvidaste {
+  color: #b84a22 !important;
+  text-decoration: none !important;
+  font-size: 0.9rem;
+}
+
+.caja-password {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  width: 100% !important;
+  background-color: #ffffff !important;
+  border: 1px solid #d8cfc2 !important;
+  border-radius: 12px !important;
+  padding: 0.65rem 0.9rem !important;
+}
+
+.input-password {
+  flex: 1 1 auto !important;
+  width: 100% !important;
+  min-width: 0;
+  border: none !important;
+  outline: none !important;
+  background: transparent !important;
+  padding: 0 !important;
+}
+
+.icono-ojo {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  flex-shrink: 0;
+  cursor: pointer;
+  color: #5c534a !important;
+  margin-left: 0.5rem;
+}
