@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { useNavigate } from "react-router-dom";
 import LibrosCatalogo from "./Libroscatalogo";
-import FooterGenero from "./FooterGenero";
+import FooterGenero from "./footerGenero";
 import "../styles/sesion.css";
 import { booksData as listalibros } from "../data/booksData";
 
