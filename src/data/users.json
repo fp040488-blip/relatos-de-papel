@@ -15,9 +15,9 @@
   },
   {
     "id": "u-002",
-    "name": "Lector de ejemplo",
-    "email": "lector@correo.com",
-    "password": "lector123",
+    "name": "Fernanda Lema",
+    "email": "fernanda@gmail.com",
+    "password": "456789",
     "phone": "+593 99 000 0001",
     "address": {
       "street": "Av. de los Libros 123",
