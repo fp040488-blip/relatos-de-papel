@@ -36,3 +36,16 @@
 .sesion-enlace-soporte {
   color: #b84a22;
 }
+
+.btn.btn-secundario,
+.btn-secundario {
+  --bs-btn-bg: #b84a22;
+  --bs-btn-border-color: #b84a22;
+  --bs-btn-color: #ffffff;
+  --bs-btn-hover-bg: #9c3d1a;
+  --bs-btn-hover-border-color: #9c3d1a;
+  --bs-btn-hover-color: #ffffff;
+  background-color: #b84a22 !important;
+  border-color: #b84a22 !important;
+  color: #ffffff !important;
+}
