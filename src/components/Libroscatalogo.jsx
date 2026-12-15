@@ -1,3 +1,4 @@
+import BookCover from "../components/BookCover";
 import "../styles/libroscatalogo.css";
 
 function LibrosCatalogo({
@@ -22,6 +23,15 @@ function LibrosCatalogo({
     }
   };
 
+  const libroPortada = {
+    title: titulo,
+    genre: categoria,
+    cover: {
+      background: colorFondo,
+      color: colorTexto,
+    },
+  };
+
   return (
     <article
       className="libro-card libro-clickeable"
@@ -31,13 +41,7 @@ function LibrosCatalogo({
       onClick={handleAbrirLibro}
       onKeyDown={handleKeyDown}
     >
-      <div
-        className="libro-portada"
-        style={{ backgroundColor: colorFondo, color: colorTexto }}
-      >
-        <h2 className="portada-titulo">{titulo}</h2>
-        <span className="portada-categoria">{categoria}</span>
-      </div>
+      <BookCover book={libroPortada} />
 
       <div className="libro-info">
         <h3 className="libro-titulo" title={titulo}>

@@ -266,3 +266,27 @@ body {
 .btn-catalogo.btn-secundario:hover {
   background-color: rgba(110, 99, 89, 0.08);
 }
+
+.libro-portada.rp-portada--mini {
+  width: 48px;
+  height: 68px;
+  aspect-ratio: auto;
+  padding: 0.35rem 0.4rem 0.35rem 0.65rem;
+  border-radius: 4px 8px 8px 4px;
+  margin-bottom: 0;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.12);
+  justify-content: center;
+}
+
+.libro-portada.rp-portada--mini::before {
+  width: 6px;
+}
+
+.libro-portada.rp-portada--mini .portada-titulo {
+  font-size: 0.65rem;
+  line-height: 1.15;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
