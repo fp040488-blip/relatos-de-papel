@@ -1,4 +1,5 @@
 import { useState } from "react";
+import BookCover from "./BookCover";
 
 function FormularioContacto() {
   const [nombre, setNombre] = useState("");
@@ -22,16 +23,22 @@ function FormularioContacto() {
     <div className="card shadow-sm">
       <div className="row g-0 min-vh-100">
         <div className="col-lg-3">
-          <div className="libro-portada portada-bosque">
-            <h3 className="libro-titulo">El río que no dormía</h3>
-            <span className="libro-genero">NOVELA</span>
-          </div>
+          <BookCover
+            className="portada-bosque"
+            book={{
+              title: "El río que no dormía",
+              genre: "NOVELA",
+            }}
+          />
         </div>
         <div className="col-lg-3">
-          <div className="libro-portada portada-mostaza">
-            <h3 className="libro-titulo">El río que no dormía</h3>
-            <span className="libro-genero">NOVELA</span>
-          </div>
+          <BookCover
+            className="portada-mostaza"
+            book={{
+              title: "El río que no dormía",
+              genre: "NOVELA",
+            }}
+          />
         </div>
         <div className="col-lg-3">col-4</div>
         <div className="col-lg-3">col-4</div>

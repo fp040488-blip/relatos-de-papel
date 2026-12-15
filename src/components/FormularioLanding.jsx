@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { useNavigate } from "react-router-dom";
+import BookCover from "./BookCover";
 
 function FormularioLanding({ onBuscar = () => {} }) {
   const [termino, setTermino] = useState("");
@@ -15,6 +16,15 @@ function FormularioLanding({ onBuscar = () => {} }) {
     e.preventDefault();
     onBuscar(filtro);
     navigate("/catalogo");
+  };
+
+  const irDirectoACatalogo = () => navigate("/catalogo");
+
+  const manejarTecla = (e) => {
+    if (e.key === "Enter" || e.key === " ") {
+      e.preventDefault();
+      navigate("/catalogo");
+    }
   };
 
   return (
@@ -75,67 +85,76 @@ function FormularioLanding({ onBuscar = () => {} }) {
         <div className="col-lg-6 portada-crema d-flex flex-column justify-content-center align-items-center p-4 p-md-5">
           <div className="estante-libros">
             <div
-              className="libro-portada portada-izq"
               role="button"
               tabIndex={0}
               style={{ cursor: "pointer" }}
-              onClick={() => navigate("/catalogo")}
-              onKeyDown={(e) => {
-                if (e.key === "Enter" || e.key === " ") {
-                  e.preventDefault();
-                  navigate("/catalogo");
-                }
-              }}
+              onClick={irDirectoACatalogo}
+              onKeyDown={manejarTecla}
             >
-              <span className="libro-titulo">
-                El río que
-                <br />
-                no dormía
-              </span>
-              <span className="libro-categoria">NOVELA</span>
+              <BookCover
+                className="portada-izq"
+                book={{
+                  title: (
+                    <>
+                      El río que
+                      <br />
+                      no dormía
+                    </>
+                  ),
+                  genre: "NOVELA",
+                  colorFondo: "#243b2c",
+                  colorTexto: "#142219",
+                }}
+              />
             </div>
 
             <div
-              className="libro-portada portada-centro"
               role="button"
               tabIndex={0}
               style={{ cursor: "pointer" }}
-              onClick={() => navigate("/catalogo")}
-              onKeyDown={(e) => {
-                if (e.key === "Enter" || e.key === " ") {
-                  e.preventDefault();
-                  navigate("/catalogo");
-                }
-              }}
+              onClick={irDirectoACatalogo}
+              onKeyDown={manejarTecla}
             >
-              <div className="libro-simbolo" aria-hidden="true" />
-              <span className="libro-titulo">
-                Mapas de
-                <br />
-                la memoria
-              </span>
-              <span className="libro-categoria">ENSAYO</span>
+              <BookCover
+                symbol
+                className="portada-centro"
+                book={{
+                  title: (
+                    <>
+                      Mapas de
+                      <br />
+                      la memoria
+                    </>
+                  ),
+                  genre: "ENSAYO",
+                  colorFondo: "#b84a27",
+                  colorTexto: "#2b120a",
+                }}
+              />
             </div>
 
             <div
-              className="libro-portada portada-der"
               role="button"
               tabIndex={0}
               style={{ cursor: "pointer" }}
-              onClick={() => navigate("/catalogo")}
-              onKeyDown={(e) => {
-                if (e.key === "Enter" || e.key === " ") {
-                  e.preventDefault();
-                  navigate("/catalogo");
-                }
-              }}
+              onClick={irDirectoACatalogo}
+              onKeyDown={manejarTecla}
             >
-              <span className="libro-titulo">
-                Versos de
-                <br />
-                lluvia
-              </span>
-              <span className="libro-categoria">POESÍA</span>
+              <BookCover
+                className="portada-der"
+                book={{
+                  title: (
+                    <>
+                      Versos de
+                      <br />
+                      lluvia
+                    </>
+                  ),
+                  genre: "POESÍA",
+                  colorFondo: "#e2be58",
+                  colorTexto: "#2e2409",
+                }}
+              />
             </div>
           </div>
         </div>

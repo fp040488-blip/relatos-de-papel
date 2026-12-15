@@ -1,9 +1,9 @@
 import { useRef, useState } from "react";
 import { useNavigate, useLocation } from "react-router-dom";
+import BookCover from "./BookCover";
 
 // llamada a estilo css de sesion
 import "../styles/sesion.css";
-
 
 // funciones de validacion para usuarios desde archivo json users.json
 import { validarCredencialesFormulario } from "../utils/sesiones/validacionesSesion";
@@ -112,29 +112,44 @@ function FormularioInicioSesion({ onLogin = () => {} }) {
           </div>
 
           <div className="d-flex align-items-end gap-3 ps-md-4 espacio-bajar-libros mb-auto">
-            <div className="libro-portada portada-mostaza pos-libro-izq">
-              <span>
-                Versos de
-                <br />
-                lluvia
-              </span>
-            </div>
+            <BookCover
+              className="portada-mostaza pos-libro-izq"
+              book={{
+                title: (
+                  <>
+                    Versos de
+                    <br />
+                    lluvia
+                  </>
+                ),
+              }}
+            />
 
-            <div className="libro-portada portada-tomate pos-libro-centro">
-              <span>
-                Mapas de la
-                <br />
-                memoria
-              </span>
-            </div>
+            <BookCover
+              className="portada-tomate pos-libro-centro"
+              book={{
+                title: (
+                  <>
+                    Mapas de la
+                    <br />
+                    memoria
+                  </>
+                ),
+              }}
+            />
 
-            <div className="libro-portada portada-blanco pos-libro-der">
-              <span>
-                Cartas al
-                <br />
-                porvenir
-              </span>
-            </div>
+            <BookCover
+              className="portada-blanco pos-libro-der"
+              book={{
+                title: (
+                  <>
+                    Cartas al
+                    <br />
+                    porvenir
+                  </>
+                ),
+              }}
+            />
           </div>
 
           <div className="bloque-texto-inferior espacio-vertical-amplio sesion-bloque-inferior">
