@@ -1,0 +1,242 @@
+[
+  {
+    "id": "RP-001",
+    "isbn": "9789942000011",
+    "title": "El río que no dormía",
+    "author": "Lucía Andrade",
+    "genre": "Novela",
+    "price": 18.5,
+    "currency": "USD",
+    "stock": 12,
+    "year": 2021,
+    "pages": 312,
+    "language": "Español",
+    "publisher": "Editorial de ejemplo",
+    "description": "Una familia de la costa guarda un secreto que el río se niega a olvidar.",
+    "cover": {
+      "background": "#2F4A3A",
+      "color": "#F6F1E7"
+    },
+    "featured": true
+  },
+  {
+    "id": "RP-002",
+    "isbn": "9789942000028",
+    "title": "Mapas de la memoria",
+    "author": "Tomás Villacís",
+    "genre": "Ensayo",
+    "price": 21.0,
+    "currency": "USD",
+    "stock": 8,
+    "year": 2019,
+    "pages": 224,
+    "language": "Español",
+    "publisher": "Editorial de ejemplo",
+    "description": "Ensayos breves sobre cómo los lugares construyen lo que recordamos.",
+    "cover": {
+      "background": "#B4532A",
+      "color": "#FFF7EC"
+    },
+    "featured": true
+  },
+  {
+    "id": "RP-003",
+    "isbn": "9789942000035",
+    "title": "Versos de lluvia",
+    "author": "Elena Cárdenas",
+    "genre": "Poesía",
+    "price": 12.9,
+    "currency": "USD",
+    "stock": 20,
+    "year": 2022,
+    "pages": 96,
+    "language": "Español",
+    "publisher": "Editorial de ejemplo",
+    "description": "Poemas escritos durante un invierno largo en la sierra.",
+    "cover": {
+      "background": "#E9C46A",
+      "color": "#1F1B16"
+    },
+    "featured": true
+  },
+  {
+    "id": "RP-004",
+    "isbn": "9789942000042",
+    "title": "La ballena que cantaba",
+    "author": "Mateo Rivas",
+    "genre": "Infantil",
+    "price": 14.75,
+    "currency": "USD",
+    "stock": 15,
+    "year": 2020,
+    "pages": 48,
+    "language": "Español",
+    "publisher": "Editorial de ejemplo",
+    "description": "Una ballena pequeña aprende a cantar con su propia voz.",
+    "cover": {
+      "background": "#5B7DB1",
+      "color": "#FFFFFF"
+    },
+    "featured": true
+  },
+  {
+    "id": "RP-005",
+    "isbn": "9789942000059",
+    "title": "Casa de los vientos",
+    "author": "Valeria Ponce",
+    "genre": "Novela",
+    "price": 19.9,
+    "currency": "USD",
+    "stock": 6,
+    "year": 2023,
+    "pages": 368,
+    "language": "Español",
+    "publisher": "Editorial de ejemplo",
+    "description": "Tres generaciones de mujeres en una casa donde nunca deja de soplar el viento.",
+    "cover": {
+      "background": "#7A3E65",
+      "color": "#FFF4FA"
+    },
+    "featured": true
+  },
+  {
+    "id": "RP-006",
+    "isbn": "9789942000066",
+    "title": "Cartas al porvenir",
+    "author": "Julián Espinosa",
+    "genre": "Clásicos",
+    "price": 16.0,
+    "currency": "USD",
+    "stock": 9,
+    "year": 1958,
+    "pages": 280,
+    "language": "Español",
+    "publisher": "Editorial de ejemplo",
+    "description": "Correspondencia de un maestro rural con sus antiguos alumnos.",
+    "cover": {
+      "background": "#3B3530",
+      "color": "#F6F1E7"
+    },
+    "featured": true
+  },
+  {
+    "id": "RP-007",
+    "isbn": "9789942000073",
+    "title": "Pequeño atlas del cielo",
+    "author": "Camila Torres",
+    "genre": "Infantil",
+    "price": 17.25,
+    "currency": "USD",
+    "stock": 14,
+    "year": 2021,
+    "pages": 64,
+    "language": "Español",
+    "publisher": "Editorial de ejemplo",
+    "description": "Un recorrido ilustrado por las constelaciones para pequeños curiosos.",
+    "cover": {
+      "background": "#D98E5F",
+      "color": "#1F1B16"
+    },
+    "featured": true
+  },
+  {
+    "id": "RP-008",
+    "isbn": "9789942000080",
+    "title": "Sobre el silencio",
+    "author": "Andrés Molina",
+    "genre": "Ensayo",
+    "price": 15.4,
+    "currency": "USD",
+    "stock": 0,
+    "year": 2018,
+    "pages": 176,
+    "language": "Español",
+    "publisher": "Editorial de ejemplo",
+    "description": "Reflexiones sobre el valor de callar en un mundo ruidoso.",
+    "cover": {
+      "background": "#8AA399",
+      "color": "#1F1B16"
+    },
+    "featured": true
+  },
+  {
+    "id": "RP-009",
+    "isbn": "9789942000097",
+    "title": "La última librería del puerto",
+    "author": "Sofía Mena",
+    "genre": "Novela",
+    "price": 20.5,
+    "currency": "USD",
+    "stock": 11,
+    "year": 2024,
+    "pages": 296,
+    "language": "Español",
+    "publisher": "Editorial de ejemplo",
+    "description": "Una librera se niega a cerrar su tienda frente al mar.",
+    "cover": {
+      "background": "#2F4A3A",
+      "color": "#F6F1E7"
+    },
+    "featured": false
+  },
+  {
+    "id": "RP-010",
+    "isbn": "9789942000103",
+    "title": "Cuadernos de viaje",
+    "author": "Diego Salazar",
+    "genre": "Ensayo",
+    "price": 13.8,
+    "currency": "USD",
+    "stock": 7,
+    "year": 2017,
+    "pages": 192,
+    "language": "Español",
+    "publisher": "Editorial de ejemplo",
+    "description": "Notas de un viajero que recorrió los Andes a pie.",
+    "cover": {
+      "background": "#B4532A",
+      "color": "#FFF7EC"
+    },
+    "featured": false
+  },
+  {
+    "id": "RP-011",
+    "isbn": "9789942000110",
+    "title": "Canciones para dormir lunas",
+    "author": "Isabel Ruiz",
+    "genre": "Poesía",
+    "price": 11.5,
+    "currency": "USD",
+    "stock": 18,
+    "year": 2023,
+    "pages": 72,
+    "language": "Español",
+    "publisher": "Editorial de ejemplo",
+    "description": "Nanas y poemas para leer en voz alta antes de dormir.",
+    "cover": {
+      "background": "#5B7DB1",
+      "color": "#FFFFFF"
+    },
+    "featured": false
+  },
+  {
+    "id": "RP-012",
+    "isbn": "9789942000127",
+    "title": "El jardín de las horas",
+    "author": "Ricardo Paredes",
+    "genre": "Clásicos",
+    "price": 17.9,
+    "currency": "USD",
+    "stock": 5,
+    "year": 1964,
+    "pages": 340,
+    "language": "Español",
+    "publisher": "Editorial de ejemplo",
+    "description": "Un relojero descubre que su jardín marca el tiempo de otra manera.",
+    "cover": {
+      "background": "#7A3E65",
+      "color": "#FFF4FA"
+    },
+    "featured": false
+  }
+]

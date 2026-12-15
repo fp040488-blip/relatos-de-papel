@@ -1,0 +1,38 @@
+.sesion-seccion,
+.sesion-fila {
+  min-height: 100dvh;
+}
+
+.sesion-columna-izquierda,
+.sesion-columna-derecha {
+  min-height: 100vh;
+}
+
+.sesion-marca-texto {
+  color: #f6efe2;
+}
+
+.sesion-bloque-inferior {
+  max-width: 420px;
+}
+
+.sesion-titulo-esperando {
+  line-height: 1;
+}
+
+.sesion-subtitulo-intro {
+  max-width: 370px;
+}
+
+.sesion-contenedor-form {
+  max-width: 430px;
+}
+
+.sesion-bienvenida {
+  color: #b84a22;
+  letter-spacing: 0.08em;
+}
+
+.sesion-enlace-soporte {
+  color: #b84a22;
+}

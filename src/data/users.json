@@ -1,0 +1,44 @@
+[
+  {
+    "id": "u-001",
+    "name": "José tarapués",
+    "email": "jose@gmail.com",
+    "password": "123456",
+    "phone": "+593 0991524788",
+    "address": {
+      "street": "Principal",
+      "city": "Quito",
+      "province": "Pichincha",
+      "country": "Ecuador"
+    },
+    "memberSince": "2025-03-14"
+  },
+  {
+    "id": "u-002",
+    "name": "Lector de ejemplo",
+    "email": "lector@correo.com",
+    "password": "lector123",
+    "phone": "+593 99 000 0001",
+    "address": {
+      "street": "Av. de los Libros 123",
+      "city": "Quito",
+      "province": "Pichincha",
+      "country": "Ecuador"
+    },
+    "memberSince": "2025-03-14"
+  },
+  {
+    "id": "u-003",
+    "name": "Ana Prueba",
+    "email": "ana@correo.com",
+    "password": "ana12345",
+    "phone": "+593 99 000 0002",
+    "address": {
+      "street": "Calle Papel 45",
+      "city": "Guayaquil",
+      "province": "Guayas",
+      "country": "Ecuador"
+    },
+    "memberSince": "2026-01-08"
+  }
+]
