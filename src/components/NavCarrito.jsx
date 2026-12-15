@@ -1,4 +1,5 @@
 import { Link } from "react-router-dom";
+import BotonCarrito from "../components/botoncarrito";
 import "../styles/navbarCarrito.css";
 
 function NavCarrito({
@@ -80,27 +81,10 @@ function NavCarrito({
             </span>
           </button>
 
-          <button
-            type="button"
-            className="carrito-pill"
-            onClick={onAbrirCarrito}
-          >
-            <span className="carrito-icon" aria-hidden="true">
-              <svg
-                width="16"
-                height="16"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                strokeWidth="2"
-              >
-                <path d="M6 7h12l-1 13H7L6 7z" />
-                <path d="M9 7V5a3 3 0 0 1 6 0v2" />
-              </svg>
-            </span>
-            <span>Carrito</span>
-            <span className="carrito-badge">{totalItems}</span>
-          </button>
+          <BotonCarrito
+            totalItems={totalItems}
+            onAbrirCarrito={onAbrirCarrito}
+          />
         </div>
       </div>
     </header>
