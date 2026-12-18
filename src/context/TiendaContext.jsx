@@ -1,8 +1,11 @@
-import { createContext, useContext, useRef, useState } from "react";
+import { useRef, useState } from "react";
+import { TiendaContext } from "./contextoTienda";
+import { obtenerPrecioUnitario } from "../utils/precios";
 import { notificarMensaje } from "../utils/notificaciones";
 import ordersData from "../data/orders.json";
 
-const TiendaContext = createContext(null);
+// El objeto del contexto está en ./contextoTienda.js
+// y el hook para consumirlo en src/hooks/useTienda.js
 
 export function TiendaProvider({ children }) {
   const ultimoMensajeRef = useRef("");
@@ -18,10 +21,7 @@ export function TiendaProvider({ children }) {
   const [pedidos, setPedidos] = useState(pedidosIniciales);
 
   const agregarLibro = (libro) => {
-    const precioNum =
-      typeof libro.precioNumerico === "number"
-        ? libro.precioNumerico
-        : parseFloat(String(libro.precio ?? "0").replace(/[^0-9.]/g, "")) || 0;
+    const precioNum = obtenerPrecioUnitario(libro);
 
     let nuevaCantidad = 1;
 
@@ -63,6 +63,35 @@ export function TiendaProvider({ children }) {
     notificarMensaje(
       "success",
       `«${libro.titulo}» añadido al carrito (Cant.: ${nuevaCantidad}).`,
+      ultimoMensajeRef
+    );
+  };
+
+  // Quita UNA unidad de un libro del carrito (nunca baja de 1;
+  // para quitar el libro entero se usa eliminarItem)
+  const quitarUnidad = (idLibro) => {
+    const actual = carrito.find(
+      (item) => String(item.id) === String(idLibro)
+    );
+    if (!actual || (actual.cantidad || 1) <= 1) return;
+
+    const nuevaCantidad = (actual.cantidad || 1) - 1;
+
+    setCarrito((prev) =>
+      prev.map((item) =>
+        String(item.id) === String(idLibro)
+          ? { ...item, cantidad: nuevaCantidad }
+          : item
+      )
+    );
+
+    if (ultimoMensajeRef.current) {
+      ultimoMensajeRef.current = "";
+    }
+
+    notificarMensaje(
+      "success",
+      `Se quitó una unidad de «${actual.titulo}» (Cant.: ${nuevaCantidad}).`,
       ultimoMensajeRef
     );
   };
@@ -134,6 +163,7 @@ export function TiendaProvider({ children }) {
     setCarritoAbierto,
     pedidos,
     agregarLibro,
+    quitarUnidad,
     eliminarItem,
     completarPedido,
     cerrarSesion,
@@ -143,13 +173,4 @@ export function TiendaProvider({ children }) {
   return (
     <TiendaContext.Provider value={value}>{children}</TiendaContext.Provider>
   );
-}
-
-// Custom hook que consume TiendaContext mediante useContext
-export function useTienda() {
-  const context = useContext(TiendaContext);
-  if (!context) {
-    throw new Error("useTienda debe utilizarse dentro de un TiendaProvider");
-  }
-  return context;
 }
