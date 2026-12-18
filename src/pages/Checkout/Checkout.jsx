@@ -1,3 +1,4 @@
+import { useTienda } from "../../hooks/useTienda";
 import { useNavigate } from "react-router-dom";
 import { useResumenCarrito } from "../../hooks/useResumenCarrito";
 import { obtenerPrecioUnitario } from "../../utils/precios";
@@ -5,6 +6,20 @@ import "../../styles/catalogo.css";
 
 function Checkout({ usuario, carrito = [], onCompletarPedido }) {
   const navigate = useNavigate();
+  const { setCarritoAbierto } = useTienda();
+  // Vuelve a la página anterior (catálogo o detalle) con el carrito abierto
+  const volverAlCarrito = () => {
+  setCarritoAbierto(true);
+  // idx > 0: hay una página anterior dentro de la app
+  if (window.history.state?.idx > 0) {
+    navigate(-1);
+  } else {
+    navigate("/catalogo");
+  }
+ };
+
+
+
 
   const { subtotal } = useResumenCarrito(carrito);
 
@@ -41,6 +56,14 @@ function Checkout({ usuario, carrito = [], onCompletarPedido }) {
 
   return (
     <section className="container py-5" style={{ maxWidth: "760px" }}>
+      <button
+        type="button"
+        className="btn btn-link px-0 mb-3 checkout-volver"
+        onClick={volverAlCarrito}
+      >
+        ← Volver al carrito
+      </button>
+
       <h2 className="mb-4" style={{ fontFamily: "Lora, serif" }}>
         Checkout
       </h2>

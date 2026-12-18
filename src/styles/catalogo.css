@@ -462,3 +462,16 @@ section.container:has(> .row.g-5 .libro-portada) .list-unstyled {
     max-width: 170px !important;
   }
 }
+/* Checkout: enlace "← Volver al carrito" */
+.checkout-volver {
+  color: #3a352f;
+  font-size: 0.95rem;
+  text-decoration: none;
+}
+
+.checkout-volver:hover,
+.checkout-volver:focus-visible {
+  color: #b04b24;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
